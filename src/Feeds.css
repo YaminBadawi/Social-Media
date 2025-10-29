@@ -1,0 +1,263 @@
+
+
+.FeedP-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.form-FeedP-container{
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 20px 20px 20px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  height: 270px;
+}
+
+.form-FeedP.toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  margin-top: 5px;
+}
+
+
+
+
+
+.FeedB {
+    color: #000000;
+    font-size: 10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-style:inherit;
+    position:relative;
+    left: 29px;
+    top: -291px;
+
+}
+
+.avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #945d5d;
+    position:relative;
+    left: -10px;
+    top: -356px;
+    border: 1px solid;
+
+
+}
+
+.tweet-box{
+    font-size: medium;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    left: 5px;
+    top: 40px;
+    resize: none;
+    width: 290px;
+    border: 1px;
+    padding: 10px;
+    text-align: right;
+    text-align: left;
+}
+
+.post{
+  padding: 7px;
+  background-color:#0f9b86;
+  color:#ffffff;
+  font-size: small;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display:flexbox;
+  position: relative;
+  top: -120px;
+  width: 60px;
+}
+
+.draft {
+    padding: 7px;
+  background-color:#0f9b86;
+  color:#ffffff;
+  font-size: small;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display:flexbox;
+  position: relative;
+  top: -120px;
+  width: 100px;
+  left: 10px;
+}
+
+select {
+  padding: 7px;
+  background-color:#0f9b86;
+  color:#ffffff;
+  border: 1px solid;
+  font-size: 13px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display:flexbox;
+  position: relative;
+  top: -323px;
+  width: 108px;
+  left: 40px;
+}
+
+.image-upload {
+  display: inline-block;
+  
+}
+
+.image-btn {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  background: #f0f0f0;
+  border: 1px solid #000000;
+  padding: 8px 75px;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #333;
+  transition: 0.5s;
+  margin-top: 235px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.image-btn:hover {
+  background: #f7e6e6;
+}
+
+.image-btn img {
+  width: 20px;
+ height: 20px;
+ padding: 0px 1px;
+
+}
+
+.postb button{
+    color:  rgb(123, 66, 66) !important;
+    background-color: #0f9b86;
+    border: none;
+    
+}
+
+.prof-f {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: -100px;
+    top: -355px;
+
+    padding: 7px;
+  background-color:#12c6ab;
+  color:#000000;
+  font-size: small;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.prof-e {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: -100px;
+    top: -353px;
+    padding: 7px;
+  background-color:#12c6ab;
+  color:#000000;
+  font-size: small;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.circle-dropdown {
+  position: relative;
+  display: inline-block;
+  left: -10px;
+  top: -388px;
+}
+
+.circle {
+  width: 30px;
+    height: 30px;
+  background-color: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid;
+  
+}
+
+.side-box {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 50px; /* يظهر على يسار الدايرة */
+    background-color: #0f9b86;
+  border-radius: 6px;
+  padding: 15px;
+  z-index: 1000;
+  height: 185px;
+}
+
+.side-box button {
+  display: block;
+  width: 100%;
+  margin-bottom: 5px;
+  padding: 15px;
+  cursor: pointer;
+  border: none;
+  background-color: #f0f0f0;
+  border-radius: 7px;
+}
+
+.side-box button:hover {
+  background-color:#f7e6e6;
+}
+
+.link-btn {
+  display: inline-block;
+   margin-bottom: 5px;
+   font-size: 15px;
+  padding: 16px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 7px;
+  text-decoration:none;
+  text-align: center;
+  margin-top: 2px;
+  
+}
+.link-btn:hover {
+   background-color:#f7e6e6;
+}
+
+.link-btnn {
+  display: inline-block;
+   margin-bottom: 6px;
+   font-size: 16px;
+  padding: 17px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 7px;
+  text-decoration:none;
+  text-align: center;
+  margin-top: -5px;
+  
+}
+.link-btnn:hover {
+   background-color:#f7e6e6;
+}

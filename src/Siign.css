@@ -1,0 +1,124 @@
+/* موقع الابيض بالنسبه للصفحه */
+.Siign-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+
+/* حجم الابيض  */
+.form-Siign-container {
+  background-color: rgb(248, 248, 248);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 20px 20px 20px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  height: 310px;
+  
+}
+
+/* موقع محتويات الابيض داخل الابيض */
+.form-Siign-toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  margin-top: 5px;
+}
+
+
+/* موقع المحتويات */
+.forms {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  
+}
+
+/* موقع العنوان الرئيسي وتفاصيله Signup  */
+.forms h2 {
+  margin-bottom: 15px;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0px;
+  color: #000000;
+  
+  
+}
+
+/* موقع ال وتفاصيلهtext field   */
+.forms input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #d3bfbf;
+  border-radius: 5px;
+}
+
+/* موقع الازرار وتفاصيلها*/
+.forms button {
+  padding: 10px;
+
+  background-color:#0f9b86;
+  color:#ffffff;
+  font-size: small;
+  border: 2px solid #0f9b86;
+  border-radius: 5px;
+  cursor: pointer;
+  display:flexbox;
+  margin-top: -15px;
+  margin-bottom: 20px;
+  transform: translateY(-30px);
+  transition: border-color 0.1s;
+  
+}
+
+.forms button:hover{
+    border-color: #000000;
+}
+
+/*  لون الزر السفلي */
+
+.forms a {
+  font-size: 13px;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  text-align: right;
+  cursor: pointer;
+  
+}
+
+.forms s {
+  font-size: 12px;
+  color: #000000;
+  text-decoration:none;
+  margin-top: 1px;
+  margin-bottom: 15px;
+  text-align:center;
+  position: relative;
+  top: -42px;
+  
+}
+
+
+.forms label {
+ padding: 0px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  color: #000;
+}
+
+/* موقع التشيكبوكس وتفاصيله*/
+input[type="checkbox"]{
+ position: relative;
+ left: 100px;
+ top: 55px;
+ flex-direction: column;
+ 
+ cursor: pointer;
+}
+

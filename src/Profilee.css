@@ -1,0 +1,150 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.twitter-layout {
+  display: grid;
+  grid-template-rows: 60px 1fr 40px;
+  grid-template-columns: 250px 1fr;
+  grid-template-areas:
+    "top top"
+    "sidebar main"
+    "footer footer";
+  height: 100vh;
+}
+
+/* Top Bar */
+.top-bar {
+  grid-area: top;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-weight: bold;
+}
+
+/* Sidebar */
+.sidebar {
+  grid-area: sidebar;
+  background-color: #f1f5f8;
+  padding: 5px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  display: block;
+}
+
+.link-btnn {
+ display: flex;
+    margin-bottom: 5px;
+   font-size: 15px;
+  padding: 16px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 7px;
+  text-decoration:none;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.link-pbtnn{
+    display: flex;
+    margin-bottom: 5px;
+   font-size: 15px;
+  padding: 16px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 7px;
+  text-decoration:none;
+  text-align: center;
+  margin-top: 2px;
+}
+
+
+
+.link-pbtnn:hover {
+   background-color:#f7e6e6;
+}
+/* Footer */
+.footer {
+  grid-area: footer;
+  background-color: #f3f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 15px;
+  font-size: 15px;
+}
+
+
+.right-popup {
+  position: fixed;
+  top: 150px;
+  right: -350px; /* يبدأ مخفي خارج الشاشة */
+  width: 300px;
+  height: 40vh;
+  background-color: rgb(255, 255, 255);
+  box-shadow: -3px 0 10px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  transition: right 0.4s ease;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* لما تنضغط وتظهر */
+.right-popup.show {
+  right: 950px;
+}
+
+/* داخل المربع الأبيض */
+.popup-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 80%;
+  position: relative;
+}
+
+.popup-box input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.popup-box button {
+  padding: 10px;
+background-color:#0f9b86;
+
+  border: 2px solid #0f9b86;
+  color: rgb(255, 255, 255);
+  border-radius: 6px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform .2s;
+  transition: border-color 0.3s;
+}
+
+.popup-box button:hover {
+ border-color: black ;
+}
+
+.close-btn {
+  position: absolute;
+  top: -80px;
+  left: -10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.popup-box label {
+    font-size: 14px;
+   font-family: Arial, Helvetica, sans-serif;
+}
